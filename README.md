@@ -137,8 +137,8 @@ Food-Delivery-Analytics
 
 **Pavan Kumar**
 
-- LinkedIn: *(Add your LinkedIn profile)*
-- GitHub: *(Add your GitHub profile)*
+- LinkedIn: *(linkedin.com/in/pavankumar-satyawada-a097a7389)*
+- GitHub: *(github.com/PavanKumar14331)*
 
 ---
 
