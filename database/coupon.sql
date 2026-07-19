@@ -1,0 +1,16 @@
+USE FoodDeliveryDB;
+GO
+
+INSERT INTO Coupons
+(CouponCode, DiscountPercent, ExpiryDate)
+VALUES
+('WELCOME50',50,'2026-12-31'),
+('SAVE10',10,'2026-12-31'),
+('SAVE20',20,'2026-12-31'),
+('FOOD30',30,'2026-12-31'),
+('BIRYANI25',25,'2026-12-31'),
+('PIZZA15',15,'2026-12-31'),
+('FIRST40',40,'2026-12-31'),
+('FESTIVE35',35,'2026-12-31'),
+('MEAL20',20,'2026-12-31'),
+('FREEDEL',5,'2026-12-31');
